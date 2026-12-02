@@ -29,3 +29,17 @@ if ( uang_Yang_Dimilik_Iril >= 1000000  && tabungan_Yang_Ada >= 1000000) {
 } else {
     console.log("Kamu Belum Bisa Membeli Nya")
 }
+
+
+// ELSE IF 
+
+let orang = [0,1,2,3,4,5,6,7,8,9,10];
+const hasil1 = orang[1] + orang[4];
+
+if ( hasil1 <= 5 ) {
+    console.log("Kamu Berhasil Memecah Soal")
+} else if ( hasil >= 100) {
+    console.log("Sepertinya Kamu Sudah Berlebihan")
+} else {
+    console.log("Kamu Belum Berhasil Memecah Soal")
+}
