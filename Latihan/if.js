@@ -1,5 +1,5 @@
 const namaorang = "iril";
-let ucapan = "Haloo " + namaorang;
+const ucapan = "Haloo " + namaorang;
 
 console.log("====")
 console.log(ucapan)
@@ -12,7 +12,7 @@ if (ucapan == "Haloo iril") {
 }
 
 
-let umur = 19;
+const umur = 19;
 
 if ( umur <= 18 ) {
     console.log("iril Kamu Masih kecil Gaboleh Bawa Motor")
@@ -21,8 +21,8 @@ if ( umur <= 18 ) {
 }
 
 
-let uang_Yang_Dimilik_Iril = 1000000;
-let tabungan_Yang_Ada = 10000000;
+const uang_Yang_Dimilik_Iril = 1000000;
+const tabungan_Yang_Ada = 10000000 ;
 
 if ( uang_Yang_Dimilik_Iril >= 1000000  && tabungan_Yang_Ada >= 1000000) {
     console.log("iril Uang Kamu Sudah Cukup")

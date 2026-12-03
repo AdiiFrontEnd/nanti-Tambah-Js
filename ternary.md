@@ -1,5 +1,12 @@
 # Operator Ternary di JavaScript
 
+
+> Menurut Gw 
+Operator ternary Adalah Sebuah Operato Yang Memlih Sebuah Nilai Berdasarkan Sebuah Kondisi yang Disebut Ternary Operator
+
+> Dari Ai
+Operator ternary adalah operator di JavaScript yang memilih satu dari dua nilai berdasarkan sebuah kondisi. Disebut "ternary" karena punya tiga bagian: kondisi, hasil jika benar, dan hasil jika salah.
+---
 Operator ternary adalah satu-satunya operator JavaScript yang punya **tiga operand**. Fungsinya seperti `if...else` versi singkat yang menghasilkan nilai.
 
 ## Sintaks Dasar
