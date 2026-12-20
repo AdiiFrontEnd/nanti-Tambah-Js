@@ -11,7 +11,7 @@ for (let nama of user) {
 
 let barangGweh = ["Sepatu", "Baju", "Celana", "Jas", "Topi", "bomb"];
 
-console.log("Gw Baka Mengecek Barang Berikut Adalah Hal Yang Udah Selesai");
+console.log("Gw Bakal Mengecek Barang Berikut Adalah Hal Yang Udah Selesai");
 
 for (let barang of barangGweh) {
     console.log(" - " + barang);
